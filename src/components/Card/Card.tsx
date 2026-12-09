@@ -129,7 +129,7 @@ export const Card = forwardRef<HTMLDivElement, CardProps>(function Card(
     <button
       className={`ds-card__favorite${isFavorite ? " ds-card__favorite--active" : ""}${!showPreview ? " ds-card__favorite--light" : ""}`}
       style={{
-        background: 'rgba(34, 34, 34, 0.45)',
+        background: isFavorite ? 'rgba(255, 255, 255, 0.9)' : 'rgba(34, 34, 34, 0.45)',
         backdropFilter: 'blur(calc(var(--spacing) * 2)) saturate(160%)',
       }}
       aria-label="Add to favorites"
