@@ -73,7 +73,7 @@
 
 .ds-navbar__search:hover {
   transform: translateX(-50%) scale(1.03);
-  box-shadow: 0 calc(var(--spacing) * 1) calc(var(--spacing) * 0.5) color-mix(in srgb, var(--color-shade-02) 4%, transparent);
+  box-shadow: var(--shadow-sm);
 }
 
 .ds-navbar__search-fields {
@@ -293,7 +293,7 @@
   background: var(--color-shade-01);
   border: var(--border-width-thin) solid var(--color-neutral-02);
   border-radius: calc(var(--spacing) * 125);
-  box-shadow: 0 calc(var(--spacing) * 1) calc(var(--spacing) * 0.5) color-mix(in srgb, var(--color-shade-02) 4%, transparent);
+  box-shadow: var(--shadow-sm);
   width: fit-content;
   margin: 0 auto;
 }

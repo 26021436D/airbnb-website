@@ -48,7 +48,7 @@
   width: calc(var(--spacing) * 9);
   height: calc(var(--spacing) * 9);
   border: none;
-  background: rgba(34, 34, 34, 0.45);
+  background: var(--color-surface-muted);
   backdrop-filter: blur(calc(var(--spacing) * 2)) saturate(160%);
   filter: saturate(160%);
   cursor: pointer;
@@ -241,7 +241,7 @@
 
 .ds-card--default:hover .ds-card__image {
   transform: scale(1.03);
-  box-shadow: 0 calc(var(--spacing) * 2.25) calc(var(--spacing) * 6) rgba(0,0,0,0.15);
+  box-shadow: var(--shadow-elevation-03);
 }
 
 .ds-card__image-preview {
@@ -307,7 +307,7 @@
 
 .ds-card--sleep:hover .ds-card__image {
   transform: scale(1.03);
-  box-shadow: 0 calc(var(--spacing) * 2.25) calc(var(--spacing) * 6) rgba(0,0,0,0.15);
+  box-shadow: var(--shadow-elevation-03);
 }
 
 .ds-card__sleep-title {
@@ -618,7 +618,7 @@
 
 .ds-card--discount:hover .ds-card__image {
   transform: scale(1.03);
-  box-shadow: 0 calc(var(--spacing) * 2.25) calc(var(--spacing) * 6) rgba(0,0,0,0.15);
+  box-shadow: var(--shadow-elevation-03);
 }
 
 .ds-card--discount .ds-card__superhost-badge {

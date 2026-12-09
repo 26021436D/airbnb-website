@@ -12,7 +12,7 @@
 
 .ds-callouts:hover {
   transform: scale(1.03);
-  box-shadow: 0 calc(var(--spacing) * 2.25) calc(var(--spacing) * 6) rgba(0,0,0,0.15);
+  box-shadow: var(--shadow-elevation-03);
 }
 
 /* ── Property Highlight ── */
