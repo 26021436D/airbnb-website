@@ -1,0 +1,70 @@
+/* Accordion — Figma: Airbnb Accordion (229:2428) */
+.ds-accordion {
+  display: flex;
+  flex-direction: column;
+  border-top: var(--border-width-thin) solid var(--color-neutral-03);
+  font-family: var(--font-type-header-22pt-regular, "SF Pro", system-ui, sans-serif);
+  color: var(--color-shade-02);
+  background: var(--color-shade-01);
+}
+
+.ds-accordion__item { border-bottom: var(--border-width-thin) solid var(--color-neutral-03); }
+
+.ds-accordion__heading { margin: 0; font-size: inherit; font-weight: inherit; }
+
+.ds-accordion__trigger {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--spacing) * 3);
+  width: 100%;
+  padding: calc(var(--spacing) * 4);
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: calc(var(--spacing) * 4);
+  font-weight: 400;
+  text-align: left;
+  cursor: pointer;
+  transition: background var(--duration-fast) var(--ease-standard);
+}
+
+.ds-accordion__trigger:hover:not(:disabled) { background: var(--color-neutral-01); }
+
+.ds-accordion__trigger:focus-visible {
+  outline: 2px solid var(--color-shade-02);
+  outline-offset: -2px;
+}
+
+.ds-accordion__trigger:disabled {
+  color: var(--color-neutral-05);
+  cursor: not-allowed;
+}
+
+.ds-accordion__title { flex: 1 1 auto; min-width: 0; }
+
+.ds-accordion__chevron {
+  flex: 0 0 auto;
+  color: var(--color-neutral-07);
+  transition: transform var(--duration-fast) var(--ease-standard);
+}
+
+.ds-accordion__trigger[aria-expanded="true"] .ds-accordion__chevron { transform: rotate(180deg); }
+
+.ds-accordion--start .ds-accordion__trigger { flex-direction: row-reverse; }
+
+.ds-accordion__content {
+  padding: 0 calc(var(--spacing) * 4) calc(var(--spacing) * 4);
+  color: var(--color-neutral-07);
+  font-size: calc(var(--spacing) * 3.5);
+  line-height: 1.5;
+}
+
+.ds-accordion--sm .ds-accordion__trigger { padding: calc(var(--spacing) * 3); }
+.ds-accordion--sm .ds-accordion__content { padding: 0 calc(var(--spacing) * 3) calc(var(--spacing) * 3); }
+.ds-accordion--lg .ds-accordion__trigger { padding: calc(var(--spacing) * 5); }
+.ds-accordion--lg .ds-accordion__content { padding: 0 calc(var(--spacing) * 5) calc(var(--spacing) * 5); }
+
+@media (prefers-reduced-motion: reduce) {
+  .ds-accordion__chevron { transition: none; }
+}

@@ -1,0 +1,17 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<use xlink:href="#stroke0_418_3123" stroke="url(#paint0_radial_418_3123)"/>
+<use xlink:href="#stroke0_418_3123" stroke="url(#paint1_radial_418_3123)"/>
+<defs>
+<radialGradient id="paint0_radial_418_3123" cx="0" cy="0" r="1" gradientTransform="matrix(-40.5672 32.9999 -40.9998 -4012.22 44.7639 7.00001)" gradientUnits="userSpaceOnUse">
+<stop stop-color="#C72D65"/>
+<stop offset="0.484416" stop-color="#D23760"/>
+<stop offset="1" stop-color="#D23755"/>
+</radialGradient>
+<radialGradient id="paint1_radial_418_3123" cx="0" cy="0" r="1" gradientTransform="matrix(-40.5672 32.9999 -40.9998 -4012.22 44.7639 7.00001)" gradientUnits="userSpaceOnUse">
+<stop stop-color="#C72D65"/>
+<stop offset="0.484416" stop-color="#D23760"/>
+<stop offset="1" stop-color="#D23755"/>
+</radialGradient>
+<path id="stroke0_418_3123" d="M4 22.7583L22.9224 7.97168C23.8495 7.24726 25.1506 7.24726 26.0776 7.97169L45 22.7583M8.48438 20.0209V38.7184C8.48438 39.4262 9.05801 40 9.76563 40H39.2344C39.942 40 40.5156 39.4262 40.5156 38.7184V19.4951M19.5352 39.3592V27.1845C19.5352 26.4767 20.1088 25.9029 20.8164 25.9029H28.5039C29.2115 25.9029 29.7852 26.4767 29.7852 27.1845V39.3592M31.72 12.1262V8.28155C31.72 7.57377 32.2937 7 33.0013 7L37.3125 7C38.0201 7 38.5938 7.57377 38.5938 8.28155V17.2524" stroke-width="3" stroke-linecap="round"/>
+</defs>
+</svg>

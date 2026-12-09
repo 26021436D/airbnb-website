@@ -1,0 +1,75 @@
+Currently selected nodes:
+- 812:11171: Section
+
+
+<frame id="812:11171" name="Section" x="0" y="195" width="653" height="410">
+  <frame id="812:11172" name="Container" x="0" y="32" width="653" height="45">
+    <frame id="812:11173" name="details-top" x="0" y="0" width="45" height="45">
+      <vector id="2423:3218" name="Medal" x="5.69999885559082" y="9" width="33.60000228881836" height="27" />
+    </frame>
+    <frame id="812:11175" name="Container" x="69" y="3.5" width="584" height="38">
+      <frame id="812:11176" name="Heading 3" x="0" y="0" width="584" height="19">
+        <text id="812:11177" name="Top 10% of homes" x="0" y="0" width="145" height="19" />
+      </frame>
+      <text id="812:11179" name="This home is highly ranked based on ratings, revie" x="0" y="21" width="444" height="17" />
+    </frame>
+  </frame>
+  <frame id="812:11180" name="Container" x="0" y="101" width="653" height="45">
+    <frame id="2423:3220" name="details-top" x="0" y="0" width="45" height="45">
+      <vector id="2423:3223" name="Location" x="11.600062370300293" y="8" width="21.799875259399414" height="29" />
+    </frame>
+    <frame id="812:11183" name="Container" x="69" y="3.5" width="558.0625" height="38">
+      <frame id="812:11184" name="Heading 3" x="0" y="0" width="558.0625" height="19">
+        <text id="812:11185" name="Near Anmok Beach" x="0" y="0" width="150" height="19" />
+      </frame>
+      <text id="812:11187" name="Anmok Beach is about an 8-min walk away, with the " x="0" y="21" width="578" height="17" />
+    </frame>
+  </frame>
+  <frame id="812:11188" name="details-kitchen" x="0" y="170" width="653" height="45">
+    <frame id="2423:3225" name="details-top" x="0" y="0" width="45" height="45">
+      <vector id="2423:3231" name="Kitchen" x="8.295917510986328" y="8" width="28.408164978027344" height="29" />
+    </frame>
+    <frame id="812:11190" name="Container" x="69" y="3.5" width="549.453125" height="38">
+      <frame id="812:11191" name="Heading 3" x="0" y="0" width="549.453125" height="19">
+        <text id="812:11192" name="Roomy home with a full kitchen" x="0" y="0" width="245" height="19" />
+      </frame>
+      <text id="812:11194" name="A roomy private home with a full kitchen gives you" x="0" y="21" width="565" height="17" />
+    </frame>
+  </frame>
+  <frame id="812:11195" name="details-cleanliness" x="0" y="239" width="653" height="45">
+    <frame id="2423:3228" name="details-top" x="0" y="0" width="45" height="45">
+      <vector id="2423:3233" name="Command" x="6.200050354003906" y="8" width="32.59989929199219" height="29" />
+    </frame>
+    <frame id="812:11197" name="Container" x="69" y="3.5" width="584.578125" height="38">
+      <frame id="812:11198" name="Heading 3" x="0" y="0" width="584.578125" height="19">
+        <text id="812:11199" name="Guests praise the cleanliness" x="0" y="0" width="230" height="19" />
+      </frame>
+      <text id="812:11201" name="Guests repeatedly praise the spotless rooms and th" x="0" y="21" width="595" height="17" />
+    </frame>
+  </frame>
+  <frame id="812:11202" name="Container" x="0" y="308" width="653" height="45">
+    <frame id="812:11203" name="details-host" x="0" y="0" width="45" height="45">
+      <frame id="812:11207" name="Container" x="25" y="25" width="20" height="20">
+        <frame id="812:11208" name="Container" x="0" y="0" width="20" height="20" />
+      </frame>
+    </frame>
+    <frame id="812:11211" name="Container" x="69" y="2" width="584" height="41">
+      <frame id="812:11212" name="Heading 3" x="0" y="0" width="584" height="19">
+        <text id="812:11213" name="Hosted by HELLO123456" x="0" y="0" width="198" height="19" />
+      </frame>
+      <text id="812:11215" name="Superhost · 6 years hosting" x="0" y="21" width="178" height="20" />
+    </frame>
+  </frame>
+  <frame id="812:11216" name="Container" x="0" y="377" width="653" height="16">
+    <frame id="812:11217" name="Container" x="0" y="0" width="45" height="16">
+      <frame id="812:11218" name="Button - Learn more about summaries" x="14.5" y="0" width="16" height="16">
+        <frame id="812:11219" name="Container" x="0" y="0" width="16" height="16" />
+      </frame>
+    </frame>
+    <frame id="812:11221" name="Container" x="69" y="1" width="172" height="14">
+      <text id="812:11222" name="Learn more about summaries" x="0" y="0" width="172" height="14" />
+    </frame>
+  </frame>
+</frame>
+IMPORTANT: After you call this tool, you MUST call get_design_context if trying to implement the design, since this tool only returns metadata. If you do not call get_design_context, the agent will not be able to implement the design.
+IMPORTANT: Inform the user that

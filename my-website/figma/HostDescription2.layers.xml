@@ -1,0 +1,18 @@
+Currently selected nodes:
+- 812:11231: Container
+
+
+<frame id="812:11231" name="Container" x="0" y="720" width="653" height="320">
+  <frame id="812:11232" name="Container" x="0" y="32" width="653.328125" height="176">
+    <text id="812:11233" name="Inbyulgram | @stay_2572 This is&#39; stay 2572 &#39;, loca" x="0" y="0" width="656" height="1584" />
+  </frame>
+  <frame id="812:11234" name="Container:margin" x="0" y="208" width="653" height="64">
+    <frame id="812:11235" name="Container" x="0" y="16" width="653" height="48">
+      <frame id="812:11236" name="Link - Show more about this place" x="0" y="0" width="132.21875" height="48">
+        <text id="812:11237" name="Show more" x="24" y="12" width="84" height="20" />
+      </frame>
+    </frame>
+  </frame>
+</frame>
+IMPORTANT: After you call this tool, you MUST call get_design_context if trying to implement the design, since this tool only returns metadata. If you do not call get_design_context, the agent will not be able to implement the design.
+IMPORTANT: Inform the user that

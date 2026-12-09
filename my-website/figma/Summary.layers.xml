@@ -1,0 +1,19 @@
+Currently selected nodes:
+- 812:11240: Section:margin
+
+
+<frame id="812:11240" name="Section:margin" x="0" y="1" width="653.328125" height="416.4375">
+  <frame id="812:11241" name="Section" x="0" y="48" width="653.328125" height="328.4375">
+    <frame id="812:11242" name="Container" x="0" y="0" width="653.328125" height="50">
+      <frame id="812:11243" name="Section" x="0" y="0" width="179.453125" height="26">
+        <text id="812:11244" name="Where you&#39;ll sleep" x="0" y="0" width="172" height="26" />
+      </frame>
+    </frame>
+    <frame id="812:11245" name="Container:margin" x="0" y="50" width="653.328125" height="278.4375">
+      <instance id="2447:4059" name="Card" x="0" y="0" width="319" height="268" />
+      <instance id="2447:4064" name="Card" x="343" y="0" width="319" height="268" />
+    </frame>
+  </frame>
+</frame>
+IMPORTANT: After you call this tool, you MUST call get_design_context if trying to implement the design, since this tool only returns metadata. If you do not call get_design_context, the agent will not be able to implement the design.
+IMPORTANT: Inform the user that

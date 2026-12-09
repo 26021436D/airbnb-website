@@ -1,0 +1,6 @@
+/* AboutIcon — Figma: About Icon (2425:3297) */
+.ds-about-icon {
+  display: inline-block;
+  flex-shrink: 0;
+  color: var(--color-accent-02);
+}

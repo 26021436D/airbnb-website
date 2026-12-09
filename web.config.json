@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "entry": "my-website/pages/HomePage.tsx",
+  "title": "Airbnb",
+  "locale": "en",
+  "routes": ["/", "/stay"]
+}

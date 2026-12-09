@@ -1,0 +1,16 @@
+Currently selected nodes:
+- 2581:1165: Type=Share
+
+
+<frame id="420:8330" name="Button Icon" x="1067" y="132" width="277" height="46">
+  <symbol id="420:8311" name="Type=Profile" x="11" y="11" width="24" height="24" />
+  <symbol id="420:8309" name="Type=Menu" x="44" y="11" width="24" height="24" />
+  <symbol id="420:8310" name="Type=Search" x="77" y="11" width="24" height="24" />
+  <symbol id="420:8308" name="Type=Redirect" x="110" y="11" width="24" height="24" />
+  <symbol id="420:8307" name="Type=Previous" x="143" y="11" width="24" height="24" />
+  <symbol id="420:8306" name="Type=Next" x="176" y="11" width="24" height="24" />
+  <symbol id="2331:4352" name="Type=Langauge" x="209" y="11" width="24" height="24" />
+  <symbol id="2581:1165" name="Type=Share" x="242" y="11" width="24" height="24" />
+</frame>
+IMPORTANT: After you call this tool, you MUST call get_design_context if trying to implement the design, since this tool only returns metadata. If you do not call get_design_context, the agent will not be able to implement the design.
+IMPORTANT: Inform the user that

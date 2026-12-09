@@ -1,0 +1,65 @@
+/* Chips — Figma: Chips (234:2568) */
+.ds-chips {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: calc(var(--spacing) * 14.75);
+  height: calc(var(--spacing) * 10);
+  padding: calc(var(--spacing) * 2.5) calc(var(--spacing) * 5);
+  border: var(--border-width-thin) solid var(--color-border);
+  border-radius: var(--radius-full);
+  background: var(--color-bg);
+  font-family: var(--font-type-body-copy-16pt-regular, "SF Pro", system-ui, sans-serif);
+  font-size: var(--text-type-body-copy-16pt-regular);
+  font-weight: var(--font-weight-type-body-copy-16pt-regular);
+  color: var(--color-text);
+  cursor: pointer;
+  box-shadow: var(--shadow-elevation-03);
+  transition: background-color var(--duration-fast) var(--ease-standard), box-shadow var(--duration-fast) var(--ease-standard);
+  box-sizing: border-box;
+}
+
+/* Hover state */
+.ds-chips:hover:not(:disabled) {
+  background: var(--color-neutral-02);
+  box-shadow: none;
+}
+
+/* Pressed state (active) */
+.ds-chips:active:not(:disabled) {
+  border-width: calc(var(--border-width-thin) * 2);
+  border-color: var(--color-text);
+  box-shadow: none;
+}
+
+/* Focus state */
+.ds-chips:focus-visible:not(:disabled),
+.ds-chips--focused {
+  outline: calc(var(--spacing) * 1) solid var(--color-shade-02);
+  outline-offset: calc(var(--spacing) * 1);
+}
+
+/* Selected state - higher specificity to override :active */
+.ds-chips.ds-chips--selected {
+  background: var(--color-text);
+  border-color: var(--color-text);
+  color: var(--color-bg);
+  font-family: var(--font-type-body-copy-16pt-semibold, "SF Pro", system-ui, sans-serif);
+  font-weight: var(--font-weight-type-body-copy-16pt-semibold);
+  box-shadow: none;
+}
+
+.ds-chips.ds-chips--selected:hover:not(:disabled) {
+  background: var(--color-text);
+}
+
+.ds-chips.ds-chips--selected:active:not(:disabled) {
+  background: var(--color-text);
+  border-color: var(--color-text);
+  color: var(--color-bg);
+}
+
+.ds-chips:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

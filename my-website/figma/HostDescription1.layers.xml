@@ -1,0 +1,8 @@
+<frame id="812:11226" name="Container" x="0" y="32" width="653" height="50">
+  <frame id="812:11227" name="Container" x="16" y="16" width="354" height="18">
+    <text id="812:11228" name="Some info has been automatically translated." x="0" y="-0.5" width="354" height="19" />
+  </frame>
+  <text id="812:11230" name="Show original" x="386" y="15.5" width="102" height="19" />
+</frame>
+IMPORTANT: After you call this tool, you MUST call get_design_context if trying to implement the design, since this tool only returns metadata. If you do not call get_design_context, the agent will not be able to implement the design.
+IMPORTANT: Inform the user that

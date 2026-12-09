@@ -1,0 +1,11 @@
+Currently selected nodes:
+- 2581:1165: Type=Share
+
+
+<symbol id="2581:1165" name="Type=Share" x="242" y="11" width="24" height="24">
+  <vector id="2581:1228" name="Rectangle 30" x="5" y="11" width="14" height="10" />
+  <vector id="2581:1230" name="Vector 26" x="11.999999046325684" y="2.5" width="0.0000012457753655326087" height="15" />
+  <vector id="2581:1231" name="Vector 27" x="7" y="2" width="10" height="5" />
+</symbol>
+IMPORTANT: After you call this tool, you MUST call get_design_context if trying to implement the design, since this tool only returns metadata. If you do not call get_design_context, the agent will not be able to implement the design.
+IMPORTANT: Inform the user that

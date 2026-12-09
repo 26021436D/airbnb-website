@@ -1,0 +1,15 @@
+/* SF Pro Font - Local system font */
+@font-face {
+  font-family: "SF Pro";
+  src: local("SF Pro Display"), local("SF Pro Text"), local("SF Pro");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Global reset */
+body, html {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}

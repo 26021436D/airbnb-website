@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Font Check: SF Pro in Storybook</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; max-width: 720px; margin: 0 auto; padding: 32px 24px; color: #222; line-height: 1.6; }
+  h1 { font-size: 24px; margin-bottom: 8px; }
+  h2 { font-size: 18px; margin-top: 28px; margin-bottom: 8px; border-bottom: 1px solid #ddd; padding-bottom: 4px; }
+  p { margin-bottom: 12px; }
+  ul { margin: 8px 0 16px 24px; }
+  li { margin-bottom: 6px; }
+  code { background: #f0f0f0; padding: 2px 6px; border-radius: 3px; font-size: 14px; }
+  .option { border: 1px solid #ddd; border-radius: 8px; padding: 16px; margin-bottom: 12px; }
+  .option h3 { font-size: 16px; margin-bottom: 6px; }
+  .option.yes { border-color: #008A05; background: #f0fff0; }
+  .option.no { border-color: #C13515; background: #fff8f6; }
+  .rec { background: #f0f7ff; border: 1px solid #004CC4; border-radius: 8px; padding: 16px; margin-top: 20px; }
+  .rec h3 { color: #004CC4; }
+  .step { background: #f7f7f7; border-radius: 6px; padding: 12px 16px; margin: 8px 0; }
+  .step-num { font-weight: 700; color: #FF385C; }
+  .warn { background: #fff8e1; border-left: 4px solid #f0a500; padding: 12px 16px; margin: 12px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; }
+  th, td { border: 1px solid #ddd; padding: 8px 12px; text-align: left; font-size: 14px; }
+  th { background: #f7f7f7; }
+</style>
+</head>
+<body>
+
+<h1>Font Check: SF Pro in Storybook</h1>
+<p>The main session asks whether SF Pro shows as "Loaded" in Storybook. This page explains what that means, how to check, and what each answer does.</p>
+
+<h2>Background</h2>
+<p>Your Figma design uses the font <strong>SF Pro</strong> for all text styles. You dropped <code>SF-Pro.ttf</code> into <code>my-assets/typo/</code>. The kit sorted it as <code>SF_Pro-Variable.ttf</code> (a variable font with weights 100–900).</p>
+<p>The kit can register this font file so Storybook and your website load it. But the font must actually load in the browser for text to render in SF Pro. If it does not load, the browser shows a fallback font instead.</p>
+<p>Storybook has a <strong>Foundation → Typography</strong> page. This page lists every font token and shows whether each font file is <strong>Loaded</strong> or missing. The kit uses this status to decide if it is safe to apply the typography plan.</p>
+
+<h2>How to Check</h2>
+<div class="step"><span class="step-num">1.</span> Open Storybook at <code>http://localhost:6006/</code></div>
+<div class="step"><span class="step-num">2.</span> Click <strong>Foundation</strong> in the left sidebar</div>
+<div class="step"><span class="step-num">3.</span> Click <strong>Typography</strong></div>
+<div class="step"><span class="step-num">4.</span> Look for <strong>SF Pro</strong> in the font list</div>
+<div class="step"><span class="step-num">5.</span> Check if it shows a green <strong>Loaded</strong> badge or a warning</div>
+
+<h2>What "Loaded" Means</h2>
+<table>
+  <tr><th>Status</th><th>Meaning</th></tr>
+  <tr><td>Loaded</td><td>The browser downloaded <code>SF_Pro-Variable.ttf</code> and can render text in SF Pro.</td></tr>
+  <tr><td>Not loaded / fallback</td><td>The font file was not found or failed to load. Text renders in the fallback font (system-ui / Segoe UI on Windows).</td></tr>
+</table>
+
+<h2>Option 1: Yes</h2>
+<div class="option yes">
+  <h3>Yes — SF Pro is loaded</h3>
+  <p><strong>What happens:</strong> The kit sets <code>font_check: confirmed</code> in the typography plan. It then runs <code>pnpm ds:apply-token-plan docs/plans/typography.md --prepare</code> to compute hashes and preview changes. After you approve, it applies the plan. All components (UserMenu, NavBar) and pages will use SF Pro.</p>
+  <p><strong>Impact:</strong> Text in Storybook and your website renders in SF Pro instead of the system fallback font.</p>
+  <p><strong>Risk:</strong> None. The font file is already in <code>my-assets/typo/</code> and working.</p>
+</div>
+
+<h2>Option 2: No</h2>
+<div class="option no">
+  <h3>No — Font is not showing as loaded</h3>
+  <p><strong>What happens:</strong> The kit cannot apply the typography plan. The session stops and investigates why the font did not load.</p>
+  <p><strong>Possible causes:</strong></p>
+  <ul>
+    <li>Storybook is not running or not serving the font file</li>
+    <li>The font file path is incorrect in the CSS <code>@font-face</code> declaration</li>
+    <li>The browser blocked the font (CORS, network issue)</li>
+    <li>Storybook needs a restart to pick up the new font file</li>
+  </ul>
+  <p><strong>Impact:</strong> Components continue using the system fallback font. The typography plan stays pending.</p>
+  <p><strong>Risk:</strong> Low. You can fix the issue and retry later.</p>
+</div>
+
+<h2>Font License Warning</h2>
+<div class="warn">
+  <strong>Important:</strong> Fonts in <code>my-assets/typo/</code> go online with your website and Storybook. Anyone can download them. SF Pro is free for development use under the Apple SF Pro License. Check that your use complies with the license before deploying to production.
+</div>
+
+<h2>Recommendation</h2>
+<div class="rec">
+  <h3>Check Storybook first, then answer</h3>
+  <p>Open Storybook and look at Foundation → Typography before answering. If SF Pro shows "Loaded", choose <strong>Yes</strong>. If not, choose <strong>No</strong> and the session will help fix it. Do not guess — the visual check takes 10 seconds.</p>
+</div>
+
+</body>
+</html>
