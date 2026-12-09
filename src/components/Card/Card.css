@@ -48,7 +48,6 @@
   width: calc(var(--spacing) * 9);
   height: calc(var(--spacing) * 9);
   border: none;
-  background: var(--color-surface-muted);
   backdrop-filter: blur(calc(var(--spacing) * 2)) saturate(160%);
   filter: saturate(160%);
   cursor: pointer;
