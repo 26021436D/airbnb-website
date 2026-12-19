@@ -74,7 +74,7 @@
   padding: calc(var(--spacing) * 1);
   border: var(--border-width-thin) solid var(--color-border);
   border-radius: calc(var(--spacing) * 7.5);
-  corner-shape: squircle;
+  corner-shape: superellipse(1.6);
   background: var(--color-surface-raised);
   box-shadow: var(--shadow-lg);
   list-style: none;

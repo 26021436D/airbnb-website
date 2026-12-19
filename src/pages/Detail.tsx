@@ -411,14 +411,14 @@ export default function Detail({ fadeState = "in" }: { fadeState?: "in" | "out" 
           </div>
 
           {/* Image Gallery */}
-          <div className="relative overflow-hidden -mx-9 p-9" style={{ width: 'calc(100% + 72px)', borderRadius: 'calc(var(--spacing) * 7.5)', cornerShape: 'squircle' } as React.CSSProperties}>
+          <div className="relative overflow-hidden -mx-9 p-9" style={{ width: 'calc(100% + 72px)', borderRadius: 'calc(var(--spacing) * 7.5)', cornerShape: 'superellipse(1.6)' } as React.CSSProperties}>
             <div className="grid grid-cols-2 gap-4 p-0">
               {/* Left: 1 large square image */}
               <div
                 className="aspect-square cursor-pointer overflow-hidden"
                 style={{
                   borderRadius: 'calc(var(--spacing) * 7.5)',
-                  cornerShape: 'squircle',
+                  cornerShape: 'superellipse(1.6)',
                   transition: 'transform 600ms cubic-bezier(0.24, 0.99, 0.29, 1), box-shadow 600ms cubic-bezier(0.24, 0.99, 0.29, 1)',
                 } as React.CSSProperties}
                 onClick={() => openViewer(0)}
@@ -445,7 +445,7 @@ export default function Detail({ fadeState = "in" }: { fadeState?: "in" | "out" 
                     className="aspect-square cursor-pointer overflow-hidden relative"
                     style={{
                       borderRadius: 'calc(var(--spacing) * 7.5)',
-                      cornerShape: 'squircle',
+                      cornerShape: 'superellipse(1.6)',
                       transition: 'transform 600ms cubic-bezier(0.24, 0.99, 0.29, 1), box-shadow 600ms cubic-bezier(0.24, 0.99, 0.29, 1)',
                     } as React.CSSProperties}
                     onClick={() => openViewer(i + 1)}
@@ -470,7 +470,7 @@ export default function Detail({ fadeState = "in" }: { fadeState?: "in" | "out" 
                           background: 'rgba(34, 34, 34, 0.45)',
                           backdropFilter: 'blur(calc(var(--spacing) * 2)) saturate(160%)',
                           borderRadius: 'calc(var(--spacing) * 7.5)',
-                          cornerShape: 'squircle',
+                          cornerShape: 'superellipse(1.6)',
                           border: 'none',
                           color: 'white',
                           transition: 'transform 600ms cubic-bezier(0.24, 0.99, 0.29, 1), box-shadow 600ms cubic-bezier(0.24, 0.99, 0.29, 1)',
@@ -857,7 +857,7 @@ export default function Detail({ fadeState = "in" }: { fadeState?: "in" | "out" 
             style={{
               backgroundColor: 'var(--color-bg)',
               borderRadius: 'calc(var(--spacing) * 7.5)',
-              cornerShape: 'squircle',
+              cornerShape: 'superellipse(1.6)',
               maxHeight: '80vh',
               overflow: 'hidden',
             } as React.CSSProperties}

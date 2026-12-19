@@ -3,7 +3,7 @@
   background: var(--color-bg);
   border: var(--border-width-thin) solid var(--color-border);
   border-radius: calc(var(--spacing) * 7.5);
-  corner-shape: squircle;
+  corner-shape: superellipse(1.6);
   padding: calc(var(--spacing) * 4);
   box-sizing: border-box;
   box-shadow: var(--shadow-elevation-03);
@@ -81,7 +81,7 @@
   height: calc(var(--spacing) * 18);
   background: var(--color-neutral-03);
   border-radius: calc(var(--spacing) * 3);
-  corner-shape: squircle;
+  corner-shape: superellipse(1.6);
   overflow: hidden;
   flex-shrink: 0;
   position: relative;

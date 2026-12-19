@@ -19,7 +19,7 @@
   height: calc(var(--spacing) * 15.5);
   padding: calc(var(--spacing) * 1.5);
   border-radius: calc(var(--spacing) * 6);
-  corner-shape: squircle;
+  corner-shape: superellipse(1.6);
   background: var(--color-bg);
   border: calc(var(--spacing) * 0.5) solid transparent;
   box-sizing: border-box;
