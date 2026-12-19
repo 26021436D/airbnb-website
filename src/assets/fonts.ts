@@ -17,10 +17,10 @@ export interface FontFile {
 export type FontStatus = "loading" | "loaded" | "error";
 
 const urls = import.meta.glob("../../my-assets/typo/*.{woff2,woff,ttf,otf}", {
-  eager: false,
+  eager: true,
   query: "?url",
   import: "default",
-}) as Record<string, () => Promise<string>>;
+}) as Record<string, string>;
 
 const WEIGHTS: Record<string, number> = {
   thin: 100, hairline: 100, extralight: 200, ultralight: 200, light: 300,
@@ -63,10 +63,10 @@ export function parseFontFile(file: string): Omit<FontFile, "url"> | null {
 }
 
 /** my-assets/typo 에 있는 글꼴 파일. 글꼴 이름·굵기 순. */
-export const fontFiles: FontFile[] = Object.keys(urls)
-  .map((path) => {
+export const fontFiles: FontFile[] = Object.entries(urls)
+  .map(([path, url]) => {
     const parsed = parseFontFile(path.split("/").pop() ?? "");
-    return parsed ? { ...parsed, url: "" } : null;
+    return parsed ? { ...parsed, url } : null;
   })
   .filter((font): font is FontFile => font !== null)
   .sort((a, b) => a.family.localeCompare(b.family) || String(a.weight).localeCompare(String(b.weight)) || a.style.localeCompare(b.style));
@@ -85,19 +85,11 @@ const faces = new Map<string, FontFace>();
  * preload: 바로 내려받는다. Storybook 은 Typography 페이지가 불러오기 결과를 보여 줘야 해서 켠다.
  * 웹사이트는 끈다 — 브라우저가 실제로 쓰는 글꼴만 내려받아, 쓰지 않는 글꼴로 방문자 데이터를 쓰지 않는다.
  */
-export async function registerFonts({ preload = true }: { preload?: boolean } = {}): Promise<void> {
+export function registerFonts({ preload = true }: { preload?: boolean } = {}) {
   if (registered || typeof document === "undefined" || typeof FontFace === "undefined") return;
   registered = true;
-  
-  // Load font URLs lazily
-  const fontUrls: Record<string, string> = {};
-  for (const [path, loader] of Object.entries(urls)) {
-    fontUrls[path] = await loader();
-  }
-  
   for (const font of fontFiles) {
-    const url = fontUrls[font.file] || font.url;
-    const face = new FontFace(font.family, `url(${JSON.stringify(url)})`, { weight: String(font.weight), style: font.style, display: "swap" });
+    const face = new FontFace(font.family, `url(${JSON.stringify(font.url)})`, { weight: String(font.weight), style: font.style, display: "swap" });
     faces.set(font.file, face);
     document.fonts.add(face);
     if (preload) face.load().catch(() => {
