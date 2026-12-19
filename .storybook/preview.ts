@@ -8,11 +8,9 @@ import { translateArgs } from "../src/i18n/samples";
 import "../src/tokens/tokens.css"; // `pnpm ds:tokens` 산출물
 import "./docs.css";
 import { dsTheme } from "./theme";
-import { registerFonts } from "../src/assets/fonts";
 
-// my-assets/typo 의 글꼴을 등록한다. 웹사이트(src/main.tsx)도 같은 함수로 등록한다.
-// preload false: 21MB 폰트 파일이 즉시 다운로드되지 않도록 하여 페이지 로딩 멈춤 방지
-registerFonts({ preload: false });
+// Font loading disabled for Storybook performance
+// registerFonts({ preload: false });
 
 // 기본 언어는 영어다. 헤더에서 KO 를 고르면 한국어로 바뀐다.
 const localeOf = (value: unknown): Locale => (value === "ko" ? "ko" : "en");
